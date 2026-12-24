@@ -103,14 +103,21 @@ function frameUsable(clip) {
 function askForFile(clip) {
   const ask = document.getElementById('reel-ask');
   const pick = document.getElementById('reel-pick');
+  const dismiss = document.getElementById('reel-dismiss');
   const input = document.getElementById('reel-file');
   if (!ask || !pick || !input || ask.dataset.bound === '1') {
-    if (ask) ask.hidden = false;
+    if (ask && ask.dataset.dismissed !== '1') ask.hidden = false;
     return;
   }
   ask.hidden = false;
   ask.dataset.bound = '1';
   pick.addEventListener('click', () => input.click());
+  if (dismiss) {
+    dismiss.addEventListener('click', () => {
+      ask.dataset.dismissed = '1';
+      ask.hidden = true;
+    });
+  }
   input.addEventListener('change', () => {
     const file = input.files && input.files[0];
     if (!file) return;

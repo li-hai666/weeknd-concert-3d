@@ -1,3 +1,5 @@
+import { initI18n } from './i18n.js';
+
 function $(id) {
   return document.getElementById(id);
 }
@@ -10,6 +12,7 @@ function formatClock(ms) {
 }
 
 export function createUi() {
+  initI18n();
   const gate = $('gate');
   const endcard = $('endcard');
   const phaseEl = $('phase');

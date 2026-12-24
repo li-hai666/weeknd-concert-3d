@@ -1,7 +1,7 @@
 # After Hours til Dawn — 交互式 3D 体育场演唱会
 
 <p align="center">
-  <a href="./README.md">English</a> | <b>简体中文</b>
+  <a href="./README.md">English</a> | <b>简体中文</b> · <a href="https://weeknd-concert-3d.vercel.app/"><b>立即在线体验 →</b></a>
 </p>
 
 <p align="center">

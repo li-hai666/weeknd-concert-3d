@@ -15,6 +15,8 @@
   <div id="bar-top" aria-hidden="true"></div>
   <div id="bar-bot" aria-hidden="true"></div>
 
+  <button id="lang-toggle" type="button" aria-label="Switch language">中文</button>
+
   <header id="stub">
     <div class="perforation" aria-hidden="true"></div>
     <p class="brand">After Hours</p>
@@ -24,86 +26,89 @@
     <p id="sub">Walk in</p>
     <p id="clock">00:00</p>
     <label id="scenario-wrap">
-      <span>Mode (M / H)</span>
+      <span data-i18n="modeLabel">Mode (M / H)</span>
       <select id="scenario" aria-label="Show mode">
-        <option value="auto">Auto · Moody</option>
-        <option value="climax">Climax · Full Drop</option>
-        <option value="manual">Manual · Desk</option>
-        <option value="director">Director · 10:08 After Hours</option>
+        <option value="auto" data-i18n="modeAuto">Auto · Moody</option>
+        <option value="climax" data-i18n="modeClimax">Climax · Full Drop</option>
+        <option value="manual" data-i18n="modeManual">Manual · Desk</option>
+        <option value="director" data-i18n="modeDirector">Director · 10:08 After Hours</option>
       </select>
     </label>
     <div id="desk-grid">
       <label class="desk-item">
-        <span>Pyro (G)</span>
+        <span data-i18n="pyroLabel">Pyro (G)</span>
         <select id="pyroMode" aria-label="Pyro mode">
-          <option value="hub">Hub Only</option>
-          <option value="all">All Stage</option>
-          <option value="off">Off</option>
+          <option value="hub" data-i18n="pyroHub">Hub Only</option>
+          <option value="all" data-i18n="pyroAll">All Stage</option>
+          <option value="off" data-i18n="pyroOff">Off</option>
         </select>
       </label>
       <label class="desk-item">
-        <span>Lasers (E)</span>
+        <span data-i18n="laserLabel">Lasers (E)</span>
         <select id="laserMode" aria-label="Laser mode">
-          <option value="rainbow">Rainbow</option>
-          <option value="white">White</option>
-          <option value="off">Off</option>
+          <option value="rainbow" data-i18n="laserRainbow">Rainbow</option>
+          <option value="white" data-i18n="laserWhite">White</option>
+          <option value="off" data-i18n="laserOff">Off</option>
         </select>
       </label>
       <label class="desk-item">
-        <span>Sky (L)</span>
+        <span data-i18n="skyLabel">Sky (L)</span>
         <select id="skyMode" aria-label="Sky lights mode">
-          <option value="strobe">Strobe</option>
-          <option value="on">Steady</option>
-          <option value="off">Off</option>
+          <option value="strobe" data-i18n="skyStrobe">Strobe</option>
+          <option value="on" data-i18n="skyOn">Steady</option>
+          <option value="off" data-i18n="skyOff">Off</option>
         </select>
       </label>
     </div>
     <label id="view-wrap">
-      <span>View</span>
+      <span data-i18n="viewLabel">View</span>
       <select id="viewToggle" aria-label="View">
-        <option value="third">1 · Third person</option>
-        <option value="first">2 · First person</option>
-        <option value="stand">3 · Stand</option>
-        <option value="drone">4 · Drone</option>
-        <option value="wide">5 · Wide</option>
-        <option value="pit">6 · Pit</option>
-        <option value="wing">7 · Wing</option>
-        <option value="orbit">8 · Orbit</option>
-        <option value="reverse">9 · Reverse</option>
+        <option value="third" data-i18n="viewThird">1 · Third person</option>
+        <option value="first" data-i18n="viewFirst">2 · First person</option>
+        <option value="stand" data-i18n="viewStand">3 · Stand</option>
+        <option value="drone" data-i18n="viewDrone">4 · Drone</option>
+        <option value="wide" data-i18n="viewWide">5 · Wide</option>
+        <option value="pit" data-i18n="viewPit">6 · Pit</option>
+        <option value="wing" data-i18n="viewWing">7 · Wing</option>
+        <option value="orbit" data-i18n="viewOrbit">8 · Orbit</option>
+        <option value="reverse" data-i18n="viewReverse">9 · Reverse</option>
       </select>
     </label>
   </header>
 
-  <p id="keys-hint">WASD Move · Space Jump · F Cheer · C Crouch · V / 1-9 View · H Climax · G Pyro · Q Fire · E Laser · L Sky Lights · R Color · T Flash</p>
+  <p id="keys-hint" data-i18n="keysHint">WASD Move · Space Jump · F Cheer · C Crouch · V / 1-9 View · H Climax · G Pyro · Q Fire · E Laser · L Sky Lights · R Color · T Flash</p>
 
   <div id="reel-time">
-    <span class="reel-label">Video</span>
+    <span class="reel-label" data-i18n="videoLabel">Video</span>
     <span id="reel-now">00:00</span>
     <input id="reel-scrub" type="range" min="0" max="1" value="0" step="0.1" disabled aria-label="Video time" />
     <span id="reel-end">--:--</span>
   </div>
-  <p id="resume" hidden>Click the picture to look around</p>
+  <p id="resume" data-i18n="resume" hidden>Click the picture to look around</p>
 
   <section id="gate">
     <div class="gate-copy">
-      <p class="kicker">Immersive experience</p>
+      <p class="kicker" data-i18n="kicker">Immersive experience</p>
       <h1>After Hours <span class="tour">til Dawn Tour</span></h1>
-      <p class="lede">Walk in with the crowd and stay on the floor. The night plays around you, from the tunnel to the last light.</p>
+      <p class="lede" data-i18n="lede">Walk in with the crowd and stay on the floor. The night plays around you, from the tunnel to the last light.</p>
       <div id="reel-ask" hidden>
-        <p class="lede">This browser cannot paint the video that sits beside the page. Choose the mp4 once and the screens and the sound come on.</p>
-        <button id="reel-pick" type="button">Choose video</button>
+        <p class="lede" data-i18n="reelLede">No local concert video detected. Choose any MP4 to play on the stadium LED screens with real-time beat sync, or click Enter to play with the built-in synth.</p>
+        <div class="reel-ask-actions">
+          <button id="reel-pick" type="button" data-i18n="reelPick">Choose video</button>
+          <button id="reel-dismiss" type="button" aria-label="Dismiss">×</button>
+        </div>
         <input id="reel-file" type="file" accept="video/mp4,video/*" hidden />
       </div>
-      <button id="enter" type="button">Enter</button>
+      <button id="enter" type="button" data-i18n="enter">Enter</button>
     </div>
   </section>
 
   <section id="endcard" hidden>
     <div class="gate-copy">
-      <p class="kicker">The night is over</p>
+      <p class="kicker" data-i18n="endKicker">The night is over</p>
       <h1>Dawn</h1>
       <p id="endstat" class="lede"></p>
-      <button id="replay" type="button">Enter again</button>
+      <button id="replay" type="button" data-i18n="replay">Enter again</button>
     </div>
   </section>
 

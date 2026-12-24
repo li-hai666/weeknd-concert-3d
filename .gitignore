@@ -1,0 +1,44 @@
+# Dependencies
+node_modules
+
+# Build
+dist
+dist-ssr
+*.local
+
+# Vite
+.vite
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors & local agent state
+.idea
+.vscode/*
+!.vscode/extensions.json
+*.sw?
+.cursor/
+.agents/
+
+# Media, recordings & reference photos (excluded from git)
+/43836703821-1-192.mp4
+/after-hours-10m08s.mp4
+/after-hours.html
+/public/show.mp4
+/public/videos/
+/*.jpeg
+/*.jpg

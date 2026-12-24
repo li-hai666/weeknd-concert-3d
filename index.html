@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>After Hours til Dawn Tour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=Bodoni+Moda:ital,opsz,wght@1,6..96,560;1,6..96,650&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <canvas id="view"></canvas>
+  <div id="vignette" aria-hidden="true"></div>
+  <div id="bar-top" aria-hidden="true"></div>
+  <div id="bar-bot" aria-hidden="true"></div>
+
+  <header id="stub">
+    <div class="perforation" aria-hidden="true"></div>
+    <p class="brand">After Hours</p>
+    <p class="brand-tour">til Dawn Tour</p>
+    <div class="rule"></div>
+    <p id="phase">Arrival</p>
+    <p id="sub">Walk in</p>
+    <p id="clock">00:00</p>
+    <label id="scenario-wrap">
+      <span>Mode (M / H)</span>
+      <select id="scenario" aria-label="Show mode">
+        <option value="auto">Auto · Moody</option>
+        <option value="climax">Climax · Full Drop</option>
+        <option value="manual">Manual · Desk</option>
+        <option value="director">Director · 10:08 After Hours</option>
+      </select>
+    </label>
+    <div id="desk-grid">
+      <label class="desk-item">
+        <span>Pyro (G)</span>
+        <select id="pyroMode" aria-label="Pyro mode">
+          <option value="hub">Hub Only</option>
+          <option value="all">All Stage</option>
+          <option value="off">Off</option>
+        </select>
+      </label>
+      <label class="desk-item">
+        <span>Lasers (E)</span>
+        <select id="laserMode" aria-label="Laser mode">
+          <option value="rainbow">Rainbow</option>
+          <option value="white">White</option>
+          <option value="off">Off</option>
+        </select>
+      </label>
+      <label class="desk-item">
+        <span>Sky (L)</span>
+        <select id="skyMode" aria-label="Sky lights mode">
+          <option value="strobe">Strobe</option>
+          <option value="on">Steady</option>
+          <option value="off">Off</option>
+        </select>
+      </label>
+    </div>
+    <label id="view-wrap">
+      <span>View</span>
+      <select id="viewToggle" aria-label="View">
+        <option value="third">1 · Third person</option>
+        <option value="first">2 · First person</option>
+        <option value="stand">3 · Stand</option>
+        <option value="drone">4 · Drone</option>
+        <option value="wide">5 · Wide</option>
+        <option value="pit">6 · Pit</option>
+        <option value="wing">7 · Wing</option>
+        <option value="orbit">8 · Orbit</option>
+        <option value="reverse">9 · Reverse</option>
+      </select>
+    </label>
+  </header>
+
+  <p id="keys-hint">WASD Move · Space Jump · F Cheer · C Crouch · V / 1-9 View · H Climax · G Pyro · Q Fire · E Laser · L Sky Lights · R Color · T Flash</p>
+
+  <div id="reel-time">
+    <span class="reel-label">Video</span>
+    <span id="reel-now">00:00</span>
+    <input id="reel-scrub" type="range" min="0" max="1" value="0" step="0.1" disabled aria-label="Video time" />
+    <span id="reel-end">--:--</span>
+  </div>
+  <p id="resume" hidden>Click the picture to look around</p>
+
+  <section id="gate">
+    <div class="gate-copy">
+      <p class="kicker">Immersive experience</p>
+      <h1>After Hours <span class="tour">til Dawn Tour</span></h1>
+      <p class="lede">Walk in with the crowd and stay on the floor. The night plays around you, from the tunnel to the last light.</p>
+      <div id="reel-ask" hidden>
+        <p class="lede">This browser cannot paint the video that sits beside the page. Choose the mp4 once and the screens and the sound come on.</p>
+        <button id="reel-pick" type="button">Choose video</button>
+        <input id="reel-file" type="file" accept="video/mp4,video/*" hidden />
+      </div>
+      <button id="enter" type="button">Enter</button>
+    </div>
+  </section>
+
+  <section id="endcard" hidden>
+    <div class="gate-copy">
+      <p class="kicker">The night is over</p>
+      <h1>Dawn</h1>
+      <p id="endstat" class="lede"></p>
+      <button id="replay" type="button">Enter again</button>
+    </div>
+  </section>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
